@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>tudor barratt</title>
+    <link rel="stylesheet" href="main.css" />
+    <style>
+      .textContainer {
+        height: 95vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        gap: 40px;
+        align-items: center;
+      }
+    </style>
+  </head>
+  <body id="top">
+    <section class="mainSection">
+      <div>
+        <h1 class="nameTitle">
+          <a href="index.html"><u>TUDOR BARRATT</u></a>
+        </h1>
+        <p class="mainLink"><a href="film.html">film</a></p>
+        <p class="mainLink"><a href="photography.html">photography</a></p>
+        <p class="mainLink"><a href="look.html">look at me</a></p>
+        <p class="mainLink"><u>talk to me</u></p>
+        <p class="mainLink"><a href="think.html">think of me</a></p>
+      </div>
+
+      <div class="navButton" onclick="scrollToSection('logos')">
+        <button class="scrollArrow">next</button>
+      </div>
+    </section>
+
+    <section>
+      <div class="textContainer" id="logos">
+        <a href="mailto:tudorbarratt05@gmail.com">tudorbarratt05@gmail.com</a>
+      </div>
+
+      <div class="returnText" onclick="scrollToSection('top')">
+        <div>return</div>
+      </div>
+    </section>
+
+    <script>
+      function scrollToSection(sectionId) {
+        document.getElementById(sectionId).scrollIntoView({
+          behavior: "smooth",
+        });
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>tudor barratt</title>
+    <link rel="stylesheet" href="main.css" />
+    <style>
+      /* Main landing page */
+      .mainSection {
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: left;
+        max-width: 400px;
+        margin: 0 auto;
+        padding: 20px;
+        position: relative;
+      }
+
+      /* Film section - next page */
+      .filmItem {
+        height: 100vh;
+        width: 100%;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .filmTitle {
+        font-size: 1rem;
+        font-weight: 400;
+        text-align: center;
+        margin-bottom: 40px;
+      }
+
+      .filmLayout {
+        display: grid;
+        grid-template-columns: 600px 1fr;
+        gap: 100px;
+        align-items: start;
+        max-width: 1200px;
+        width: 100%;
+      }
+
+      .filmLayout iframe {
+        width: 100%;
+        height: 338px;
+      }
+
+      /* Mobile responsive */
+      @media (max-width: 768px) {
+        .filmItem {
+          padding: 40px;
+          padding-bottom: 80px;
+        }
+
+        .filmLayout {
+          grid-template-columns: 1fr;
+          max-width: 100%;
+          gap: 20px;
+        }
+
+        .filmLayout iframe {
+          margin-bottom: 40px;
+        }
+      }
+
+      .filmContent {
+        text-align: left;
+      }
+
+      .filmContent p {
+        margin-bottom: 20px;
+        font-size: 14px;
+        line-height: 1.6;
+      }
+    </style>
+  </head>
+  <body>
+    <section class="mainSection" id="top">
+      <div>
+        <h1 class="nameTitle">
+          <a href="index.html"><u>TUDOR BARRATT</u></a>
+        </h1>
+        <p class="mainLink"><u>film</u></p>
+        <p class="mainLink"><a href="photography.html">photography</a></p>
+        <p class="mainLink"><a href="look.html">look at me</a></p>
+        <p class="mainLink"><a href="talk.html">talk to me</a></p>
+        <p class="mainLink"><a href="think.html">think of me</a></p>
+      </div>
+
+      <div class="navButton" onclick="scrollToSection('film1')">
+        <button class="scrollArrow">next</button>
+      </div>
+    </section>
+
+    <section>
+      <div class="filmItem night" id="film1">
+        <h2 class="filmTitle">cancer of the skull (2025)</h2>
+        <div class="filmLayout">
+          <iframe
+            src="https://www.youtube.com/embed/5TlWCbpT-Ic?si=yqElBKknAUp6kbda&amp;controls=0"
+            title="YouTube video player"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          >
+          </iframe>
+          <div class="filmContent">
+            <p>
+              credits <br />
+              - director - tudor barratt <br />
+              - cinematography - eliza ochea & tudor barratt <br />
+              - starring - tudor barratt <br />
+              - editor - tudor barratt <br />
+              - title card - eliza ochea <br />
+              - music - cameron winter <br />
+            </p>
+            <p>
+              synopsis <br />
+              an urban pilgrimage set to cameron winter's 'cancer of the skull'
+            </p>
+            <p>
+              accolades <br />
+              - premiered at warwick student arts festival 2025 <br />
+              - officially licensed <br />
+              - showcased by warwick digital arts & humanities lab <br />
+            </p>
+          </div>
+        </div>
+        <div class="navButton" onclick="scrollToSection('film2')">
+          <button class="scrollArrow">next</button>
+        </div>
+      </div>
+
+      <div class="filmItem day" id="film2">
+        <h2 class="filmTitle">36th life (2024)</h2>
+
+        <div class="filmLayout">
+          <iframe
+            src="https://www.youtube.com/embed/-hnqKYQxE_4?si=tEH7vwQpnvrdUQIV&amp;controls=0"
+            title="YouTube video player"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+
+          <div class="filmContent">
+            <p>
+              credits <br />
+              - director - freya clinton <br />
+              - cinematography - evie mccrae & ellis reid <br />
+              - starring - holly spence & marcia graham <br />
+              - editor - tudor barratt <br />
+              - writer - marcia graham <br />
+            </p>
+            <p>
+              synopsis <br />
+              a girl finds herself in a loop of heartbreak induced reincarnation
+            </p>
+            <p>
+              accolades <br />
+              - made in under 24 hours for warwick take24 <br />
+              - received best film, best soundtrack & best cinematography <br />
+              - nominated for best production <br />
+            </p>
+          </div>
+        </div>
+        <div class="navButton" onclick="scrollToSection('film3')">
+          <button class="scrollArrow">next</button>
+        </div>
+      </div>
+
+      <div class="filmItem night" id="film3">
+        <h2 class="filmTitle">drone (2023)</h2>
+
+        <div class="filmLayout">
+          <iframe
+            src="https://www.youtube.com/embed/sSh5IBjtf0A?si=FBMUeKql8YYT17K0&amp;controls=0"
+            title="YouTube video player"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+
+          <div class="filmContent">
+            <p>
+              credits <br />
+              - all production roles - tudor barratt <br />
+              - starring - dylan barratt, jim barratt, arianne barrat & tudor
+              barratt <br />
+            </p>
+            <p>
+              synopsis <br />
+              a mercenary is tasked with killing rab freedman, a drone unionist
+              who resists the enslaving forces of mega-corporations
+            </p>
+            <p>
+              accolades <br />
+              - shortlisted for the barney oram creativity award at the english
+              & media centre production competition 2023 <br />
+              - screened on nft1 at bfi southbank, london <br />
+            </p>
+          </div>
+        </div>
+        <div class="navButton" onclick="scrollToSection('film4')">
+          <button class="scrollArrow">next</button>
+        </div>
+      </div>
+
+      <div class="filmItem day" id="film4">
+        <h2 class="filmTitle">a walk in the woods (2021)</h2>
+
+        <div class="filmLayout">
+          <iframe
+            src="https://www.youtube.com/embed/BOo_1LgfAxc?si=H-iSmXHBt-R21d5c&amp;controls=0"
+            title="YouTube video player"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+
+          <div class="filmContent">
+            <p>
+              credits <br />
+              - all production roles - tudor barratt <br />
+              - starring - catherine o'leary & jim barratt <br />
+            </p>
+            <p>
+              synopsis <br />
+              a tranquil walk in the woods is interrupted by a sinister
+              encounter
+            </p>
+            <p>
+              accolades <br />
+              - first film made for a-level film studies at the age of 15 <br />
+            </p>
+          </div>
+        </div>
+        <div class="navButton" onclick="scrollToSection('top')">
+          <div>return</div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      function scrollToSection(sectionId) {
+        document.getElementById(sectionId).scrollIntoView({
+          behavior: "smooth",
+        });
+      }
+    </script>
+  </body>
+</html>

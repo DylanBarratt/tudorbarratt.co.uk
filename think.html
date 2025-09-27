@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>tudor barratt</title>
+    <link rel="stylesheet" href="main.css" />
+    <style>
+      .textContainer {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        gap: 40px;
+        align-items: center;
+        margin: 40px;
+      }
+    </style>
+  </head>
+  <body id="top">
+    <div class="content-wrapper">
+      <section class="mainSection">
+        <div>
+          <h1 class="nameTitle">
+            <a href="index.html"><u>TUDOR BARRATT</u></a>
+          </h1>
+          <p class="mainLink"><a href="film.html">film</a></p>
+          <p class="mainLink"><a href="photography.html">photography</a></p>
+          <p class="mainLink"><a href="look.html">look at me</a></p>
+          <p class="mainLink"><a href="talk.html">talk to me</a></p>
+          <p class="mainLink"><u>think of me</u></p>
+        </div>
+
+        <div class="navButton" onclick="scrollToSection('text')">
+          <button class="scrollArrow">next</button>
+        </div>
+      </section>
+
+      <section>
+        <div class="textContainer" id="text" onclick="updateText();">
+          <p id="changeMe"></p>
+        </div>
+      </section>
+    </div>
+
+    <div class="returnText" onclick="scrollToSection('top')">
+      <div>return</div>
+    </div>
+
+    <script>
+      function scrollToSection(sectionId) {
+        document.getElementById(sectionId).scrollIntoView({
+          behavior: "smooth",
+        });
+      }
+
+      const texts = [
+        `These are the quotes I'd like it to say:`,
+        `<b>"bravo to Tudor for this labour of love"</b> - ned on letterboxd`,
+        `<b>"I don't think I've seen a music video that so perfectly captures the calibre and vibe of its music since... god I have no idea... probably black midi's Welcome to Hell."</b> - joseph on letterboxd`,
+        `<b>"You're super cool, love your eye."</b> - @nellieislooking on youtube`,
+        `<b>"crazy good"</b> - @hitagi_end on youtube`,
+        `<b>"goated as!"</b> - @tollay857 on youtube`,
+        `<b>"Your sense for editing is seriously impressive."</b> - @everscene on youtube`,
+        `<b>"Straight fire, plots gone Heavy Metal"</b> - @XJoe360 on youtube`,
+        `<b>"this is so cool!!"</b> - @muhammadhashir667 on youtube`,
+        `<b>"Straight from the top drawer"</b> - @dellapm1 on youtube`,
+        `<b>"Cracking stuf"</b> - @Jaygreedzzz on youtube`,
+        `<b>"The craftsmanship from this young man is extraordinary! Well flippin done"</b> - @goofy9815 on youtube`,
+        `<b>"Such a great video! You have a real talent for creating amazing content."</b> - @totalwalker on youtube`,
+        `<b>"you did NOT take this"</b> - @elizaochea on instagram`,
+        `<b>"THIS IS SO AWESOME i love it!!!"</b> - @No-Decision3337 on reddit`,
+        `<b>"Lovely video!! I especially like the turn it takes around the end on the stage, everything's really well shot too. The interpretation of the lyrics is also really cool"</b> - @love_takes_miles on reddit`,
+        `<b>"god is real, I'm not kidding I'm actually for real"</b> - @spayceheater on tiktok`,
+        `<b>"whata bozo"</b> - @keirstarmer on instagram`,
+        `<b>"freaked up"</b> - anonymous`,
+        `<b>"schmuck"</b> - heard on the street`,
+        `<b>"who?"</b> - barrack obama this morning`,
+        `<b>" "</b> - margaret thatcher`,
+      ];
+
+      const textToChange = document.getElementById("changeMe");
+
+      function updateText() {
+        textToChange.innerHTML =
+          texts[Math.floor(Math.random() * texts.length)];
+        setTimeout(updateText, 10000);
+      }
+
+      updateText();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>tudor barratt</title>
+    <link rel="stylesheet" href="main.css" />
+    <style>
+      .galleryContainer {
+        height: 100vh;
+        width: 100%;
+        position: relative;
+        overflow: hidden;
+        padding: 20px;
+      }
+
+      .image-item {
+        position: absolute;
+        overflow: hidden;
+      }
+
+      .image-item img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      .image-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      /* Absolute positioning with random gaps */
+      .imageOne {
+        top: 8%;
+        left: 5%;
+        width: 22%;
+        height: 58%;
+      }
+
+      .imageTwo {
+        top: 72%;
+        left: 3%;
+        width: 25%;
+        height: 22%;
+      }
+
+      .imageThree {
+        top: 12%;
+        left: 35%;
+        width: 18%;
+        height: 25%;
+      }
+
+      .imageFour {
+        top: 45%;
+        left: 32%;
+        width: 21%;
+        height: 28%;
+      }
+
+      .imageFive {
+        top: 78%;
+        left: 48%;
+        width: 19%;
+        height: 18%;
+      }
+
+      .imageSix {
+        top: 6%;
+        left: 60%;
+        width: 17%;
+        height: 24%;
+      }
+
+      .imageSeven {
+        top: 38%;
+        left: 62%;
+        width: 16%;
+        height: 22%;
+      }
+
+      .imageEight {
+        top: 68%;
+        left: 70%;
+        width: 23%;
+        height: 26%;
+      }
+
+      .imageNine {
+        top: 15%;
+        left: 82%;
+        width: 15%;
+        height: 18%;
+      }
+
+      /* Responsive adjustments */
+      @media (max-width: 768px) {
+        .galleryContainer {
+          grid-template-columns: 1fr;
+          grid-gap: 10px;
+        }
+      }
+    </style>
+  </head>
+  <body id="top">
+    <section class="mainSection">
+      <div>
+        <h1 class="nameTitle">
+          <a href="index.html"><u>TUDOR BARRATT</u></a>
+        </h1>
+        <p class="mainLink"><a href="film.html">film</a></p>
+        <p class="mainLink"><u>photography</u></p>
+        <p class="mainLink"><a href="look.html">look at me</a></p>
+        <p class="mainLink"><a href="talk.html">talk to me</a></p>
+        <p class="mainLink"><a href="think.html">think of me</a></p>
+      </div>
+
+      <div class="navButton" onclick="scrollToSection('images')">
+        <button class="scrollArrow">next</button>
+      </div>
+    </section>
+
+    <section class="galleryContainer">
+      <div class="image-item imageOne" id="images">
+        <img src="./images/1.JPEG" />
+      </div>
+
+      <div class="image-item imageTwo">
+        <img src="./images/2.JPEG" />
+      </div>
+
+      <div class="image-item imageThree">
+        <img src="./images/3.JPEG" />
+      </div>
+
+      <div class="image-item imageFour">
+        <img src="./images/4.JPEG" />
+      </div>
+
+      <div class="image-item imageFive">
+        <img src="./images/5.JPG" />
+      </div>
+
+      <div class="image-item imageSix">
+        <img src="./images/6.JPG" />
+      </div>
+
+      <div class="image-item imageSeven">
+        <img src="./images/7.JPG" />
+      </div>
+
+      <div class="image-item imageEight">
+        <img src="./images/8.JPG" />
+      </div>
+
+      <div class="image-item imageNine">
+        <img src="./images/9.JPG" />
+      </div>
+    </section>
+
+    <div class="returnText" onclick="scrollToSection('top')">
+      <div>return</div>
+    </div>
+
+    <script>
+      function scrollToSection(sectionId) {
+        document.getElementById(sectionId).scrollIntoView({
+          behavior: "smooth",
+        });
+      }
+    </script>
+  </body>
+</html>
